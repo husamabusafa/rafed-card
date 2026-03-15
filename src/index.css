@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  font-family: 'Almarai', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #ffffff;
+  color-scheme: dark;
+  background:
+    radial-gradient(circle at top right, rgba(244, 67, 54, 0.18), transparent 24rem),
+    radial-gradient(circle at bottom left, rgba(12, 27, 107, 0.36), transparent 28rem),
+    linear-gradient(155deg, #07196e 0%, #0c1b6b 55%, #050f46 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  direction: rtl;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top right, rgba(244, 67, 54, 0.18), transparent 24rem),
+    radial-gradient(circle at bottom left, rgba(12, 27, 107, 0.36), transparent 28rem),
+    linear-gradient(155deg, #07196e 0%, #0c1b6b 55%, #050f46 100%);
+  color: #ffffff;
+}
+
+body,
+input,
+button {
+  font-family: 'Almarai', system-ui, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
